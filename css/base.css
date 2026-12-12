@@ -15,7 +15,7 @@
   - Instructions: https://ao3.org/works/65849527
   - Repository:   https://github.com/ZerafinaCSS/neos
   - License:      MIT
-  - Updated:      2026-Dec-12 19:37 UTC
+  - Updated:      2026-Dec-12 22:06 UTC
 
   ==========================================================";
 }
@@ -1431,6 +1431,13 @@ input[type=submit] {
   height: auto; /* DO NOT DELETE */
 }
 
+/* color of social media button icons on homepage */
+.resp-sharing-button__icon,
+.resp-sharing-button__icon > svg {
+  fill: currentColor;
+  stroke: currentColor;
+}
+
 /*>========== subtypes and modes ==========<*/
 
 /* hovered + focused buttons */
@@ -1454,6 +1461,7 @@ div.resp-sharing-button:is(:hover, :focus){
 
 /* currently active/selected */
 .actions a:active,
+.actions a.current,
 a.current,
 a.current:is(:hover, :focus),
 a:link.current,
@@ -1619,21 +1627,6 @@ ul.view.actions {
 
 ul.view.actions::before {
   content: "View by:";
-}
-
-/*>========== social media button icons on homepage ==========<*/
-
-.resp-sharing-button__icon > svg,
-.resp-sharing-button__icon {
-  fill: var(--int-btn-txt);
-  stroke: var(--int-btn-txt);
-}
-
-/* hovered + focused buttons */
-.resp-sharing-button:is(:hover, :focus) .resp-sharing-button__icon > svg,
-.resp-sharing-button:is(:hover, :focus) .resp-sharing-button__icon {
-  fill: var(--int-btn-hgl-txt);
-  stroke: var(--int-btn-hgl-txt);
 }
 
 /*============================================================
