@@ -1,4 +1,4 @@
-﻿.site-skin-metadata {
+.site-skin-metadata {
   content: "==================================================
 
   - Skin:         neos/theme_tumblr-blue
@@ -6,7 +6,7 @@
   - Instructions: https://ao3.org/works/65849527
   - Repository:   https://github.com/ZerafinaCSS/neos
   - License:      MIT
-  - Updated:      2026-Aug-30 12:21 UTC
+  - Updated:      2026-Dec-12 19:37 UTC
 
   ==========================================================";
 }
@@ -111,7 +111,7 @@ Inspired by the "Low-contrast classic" tumblr color palette.
   --int-btn-border:      #FFFFFF21;                /* border */
   --int-btn-txt:         #B3B3B3;                  /* text */
   --int-btn-hgl-bg:      #529ECC;                  /* background for hovered/focused buttons */
-  --int-btn-hgl-txt:     #000000;                  /* text for hovered/focused buttons */                                                                        
+  --int-btn-hgl-txt:     #000000;                  /* text for hovered/focused buttons */
 
   --int-bg:              #0D141B10;                /* background for input and select elements */
 
@@ -128,7 +128,7 @@ Inspired by the "Low-contrast classic" tumblr color palette.
 /*>========== ICON COLORS ==========<*/
 /* palette: https://coolors.co/48566a-529ecc-56bc8a-cdae00-d38a25-d9664a-d977ba-af73d4 */
 
-  /* bookmark and content icons (mostly) */  
+  /* bookmark and content icons (mostly) */
   --icon1:               #56BC8A;                  /* gen, complete, public bookmark */
   --icon2:               #CDAE00;                  /* teen */
   --icon3:               #529ECC;                  /* m/m, external work */
@@ -271,10 +271,10 @@ textarea#skin_css,
 >> 03 REGION: HEADER
 ============================================================*/
 
-/*>========== header title/heading ==========<*/
+/*>========== ao3 logo and website title ==========<*/
 
-/* new AO3 title/heading */
-#header .heading a::before {
+/* new title text */
+#header .heading a::after {
   font-weight: 900;
   font-size: 1.3em;
   font-family: "TeX Gyre Bonum", "Bookman Old Style", Bookman, Georgia, Serif;

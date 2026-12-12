@@ -1,4 +1,4 @@
-﻿/*============================================================
+/*============================================================
 
                            ~ neos ~
 
@@ -15,7 +15,7 @@
   - Instructions: https://ao3.org/works/65849527
   - Repository:   https://github.com/ZerafinaCSS/neos
   - License:      MIT
-  - Updated:      2026-Nov-29 18:15 UTC
+  - Updated:      2026-Dec-12 19:37 UTC
 
   ==========================================================";
 }
@@ -319,12 +319,12 @@ col.name {
   min-height: var(--header-height); 
 }
 
-/* remove space before header title */
+/* remove space before website title */
 #header div.clear {
   display: none;
 }
 
-/*>========== logo and title/heading ==========<*/
+/*>========== ao3 logo and website title ==========<*/
 
 /* placement */
 #header .heading {
@@ -333,30 +333,49 @@ col.name {
   padding: 0;
 }
 
-/* hide "Archive of Our Own" title + logo */
-#header .heading a * {
+/* hide "Archive of Our Own" website title */
+#header .heading a span {
   display: none;
 }
 
-/* reset title/heading font settings */
+/* setup for new title text */
 #header .heading a {
+  display: flex;
+  align-items: center;
+  column-gap: 0.5em;
   font-size: 1em;
   line-height: 1;
 }
 
-/* new AO3 title/heading */
-#header .heading a::before {
-  font-weight: 700; /* make title bold */
+/* new title text */
+#header .heading a::after {
+  display: block; /* replace "block" with "none" to hide the title text */
+  font-weight: 700; /* make text bold */
   font-size: 1.15em;
-  color: var(--txt-header); /* title/heading color */
-  content: "AO3";
+  color: var(--txt-header); /* text color */
+  content: "AO3"; /* text replacement - you can add your own text between the quotation marks */
 }
 
-/* hovered/focused title */
-#header .heading a:is(:hover, :focus)::before {
+/* hovered/focused title text */
+#header .heading a:is(:hover, :focus)::after {
   -webkit-background-clip: text;
   background-image: var(--txt-header-hgl-h1);
   color: transparent;
+}
+
+/* replace ao3 logo */
+#header .heading a img.logo {
+  display: none; /* replace "none" with "block" to display logo */
+  box-sizing: border-box;
+  height: 2.25em; /* change logo size here */
+  padding-block: 0.25em;
+  content: url("https://zerafinacss.github.io/ao3/icons/logo-01.png"); /* url for new logo; you could also add your own image url here */
+  filter: var(--header-icon);
+}
+
+/* hovered/focused ao3 logo */
+#header .heading:is(:hover, :focus) img.logo {
+  filter: var(--header-icon-hgl)
 }
 
 /*>========== header dropdown menus ==========<*/
